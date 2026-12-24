@@ -1,3 +1,3 @@
 ### Hi there 👋 this is Elio
 
-🌐 **[elioxiaolan.github.io](https://elioxiaolan.github.io)**
+I love both dogs 🐶 and cats 🐱
